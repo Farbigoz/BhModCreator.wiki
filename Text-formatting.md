@@ -123,7 +123,12 @@
 ```
 ![plist](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/plist.png)  
 
-### <a name="Tab"></a> Tab
+### <a name="tab"></a> Tab
 ```
 <tab>Text
+```
+
+### <a name="combine"></a> Combine
+```
+<center><i><b><bgcolor="#50ff50"><color="#ff5050">Some text</color></bgcolor></b></i></center>
 ```
