@@ -53,55 +53,55 @@
 ```
 <tooltip="Tooltip text">Any text</tooltip>
 ```
-![tooltip](wiki\formatting\tooltip.png)  
+![tooltip](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/tooltip.png)  
 
 ### <a name="b"></a> Bold
 ```
 <b>Bold text</b>
 ```
-![bold](wiki\formatting\bold.png)  
+![bold](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/bold.png)  
 
 ### <a name="i"></a> Italic
 ```
 <i>Italic text</i>
 ```
-![italic](wiki\formatting\italic.png)  
+![italic](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/italic.png)  
 
 ### <a name="u"></a> Underlined
 ```
 <u>Underlined text</u>
 ```
-![underlined](wiki\formatting\underlined.png)  
+![underlined](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/underlined.png)  
 
 ### <a name="s"></a> Strikethrough
 ```
 <s>Strikethrough text</s>
 ```
-![strikethrough](wiki\formatting\strikethrough.png)  
+![strikethrough](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/strikethrough.png)  
 
 ### <a name="sup"></a> Superscript
 ```
 <sup>Superscript text</sup>
 ```
-![sup](wiki\formatting\sup.png)  
+![sup](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/sup.png)  
 
 ### <a name="sub"></a> Subscript
 ```
 <sub>Subscript text</sub>
 ```
-![sub](wiki\formatting\sub.png)  
+![sub](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/sub.png)  
 
 ### <a name="center"></a> Center
 ```
 <center>Center text</center>
 ```
-![center](wiki\formatting\center.png)  
+![center](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/center.png)  
 
 ### <a name="right"></a> Right
 ```
 <right>Right text</right>
 ```
-![right](wiki\formatting\right.png)  
+![right](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/right.png)  
 
 ### <a name="nlist"></a> Numbered list
 ```
@@ -111,7 +111,7 @@
 <el>Element 3</el>
 </nlist>
 ```
-![nlist](wiki\formatting\nlist.png)  
+![nlist](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/nlist.png)  
 
 ### <a name="plist"></a> Bulleted list
 ```
@@ -121,7 +121,7 @@
 <el>Element</el>
 </plist>
 ```
-![plist](wiki\formatting\plist.png)  
+![plist](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/plist.png)  
 
 ### <a name="Tab"></a> Tab
 ```
