@@ -25,7 +25,7 @@
 ```
 <size="36px">Heading</size>
 ```
-![size](wiki\formatting\size.png)  
+![size](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/size.png)  
 
 ### <a name="color"></a>Color
 > Default text color: #eeeeee
@@ -33,13 +33,13 @@
 ```
 <color="#ff5050">Red text</color>
 ```
-![color](wiki\formatting\color.png)  
+![color](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/color.png)  
 
 ### <a name="bgcolor"></a>Background color
 ```
 <bgcolor="#50ff50">Green background</bgcolor>
 ```
-![bgcolor](wiki\formatting\bgcolor.png)  
+![bgcolor](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/bgcolor.png)  
 
 ### <a name="url"></a> Url
 ```
@@ -47,7 +47,7 @@
 <url="https://google.com">Any text</url>
 <url="https://google.com"><color="#833DBB">Other color</color></url>
 ```
-![url](wiki\formatting\url.png)  
+![url](https://github.com/Farbigoz/BhModCreator/blob/main/wiki/formatting/url.png)  
 
 ### <a name="tooltip"></a> Tooltip
 ```
