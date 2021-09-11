@@ -1,23 +1,3 @@
-## Tag list
-* [Size](#size)
-* [Color](#color)
-* [Background color](#bgcolor)
-* [Url](#url)
-* [Tooltip](#tooltip)
-* [Bold](#b)
-* [Italic](#i)
-* [Underlined](#u)
-* [Strikethrough](#s)
-* [Superscript](#sup)
-* [Subscript](#sub)
-* [Center](#center)
-* [Right](#right)
-* [Numbered list](#nlist)
-* [Bulleted list](#plist)
-* [List item](#nlist)
-* [Tab](#tab)
-* [Combine](#combine)
-
 ## Tags
 ### <a name="size"></a>Size
 > Default text size: 14px  
