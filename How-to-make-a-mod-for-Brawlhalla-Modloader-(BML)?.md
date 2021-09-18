@@ -1,6 +1,9 @@
 # Tutorial on "How to create a mod":  
 
 _**This tutorial was made for those who already know how to mod the game files**_  
+  
+(Wiki was translated by "Qewstone™#2230")  
+  
 
 ## Step 1
 
